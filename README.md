@@ -4,8 +4,8 @@
 together form a complete conversational-agent platform.**
 
 The libraries are the organs; a host is the body that joins them
-for a business. Our reference host runs live on WhatsApp — come talk
-to it: https://github.com/sudoers-ai (start with [cogno-praxis](https://github.com/sudoers-ai/cogno-praxis)).
+for a business. Our reference host runs live on WhatsApp — [come talk to it](https://wa.me/5511931005696)
+(+55 11 93100-5696; the agent itself answers).
 
 ![The Cogno ecosystem — every organ and how they connect](assets/cogno-ecosystem.svg)
 
@@ -27,9 +27,9 @@ to it: https://github.com/sudoers-ai (start with [cogno-praxis](https://github.c
 | [cogno-meter](https://github.com/sudoers-ai/cogno-meter) | Usage metering → plan billing |
 | [cogno-aegis](https://github.com/sudoers-ai/cogno-aegis) | Encryption at rest, HMAC and input guard |
 | [cogno-observability](https://github.com/sudoers-ai/cogno-observability) | SRE/Ops monitoring: per-turn metrics → Prometheus, logs → Loki |
-| [cogno-praxis](https://github.com/sudoers-ai/cogno-praxis) | The 15-minute demo: a full agent on a local model |
+| [cogno-praxis](https://github.com/sudoers-ai/cogno-praxis) | Ready-made business verticals as MCP servers: scheduling, bookkeeping, companies, admin |
 
-📦 **6,500+ downloads on PyPI and counting** — `pip install cogno-soma`
+📦 **6,500+ downloads on PyPI and counting** — `pip install cogno-soma` · a complete agent on a free local model in ~15 minutes: see *Try it* in [cogno-anima](https://github.com/sudoers-ai/cogno-anima).
 
 ⭐ Using one of them? A star helps the next builder find it.
 
@@ -37,6 +37,10 @@ to it: https://github.com/sudoers-ai (start with [cogno-praxis](https://github.c
 
 - **[Jornada de Dados](https://sudoers-ai.github.io/)** — our gamified learning path (the repos named `jornada_*`): free, hands-on, in Portuguese.
 - **[TalkSudoers on YouTube](https://www.youtube.com/@TalkSudoers)** — the full lessons behind the Jornada.
+
+🤖 **Reading this to help someone?** Start with [llms.txt](llms.txt): what Cogno is, the business problems it solves, and how to map them to a real business.
+
+📬 [WhatsApp with the Cogno](https://wa.me/5511931005696) · contato@sudoers.com.br
 
 ---
 
