@@ -50,7 +50,7 @@ NOUMENO (normalizes the message) → NER (extracts entities) → ID (routes to t
 
 ## The story behind Cogno (outside GitHub, in Portuguese)
 
-Cogno is the next chapter of *A História do Bit*, Vinicius Vale's history of data, from the clay tablet to AI. In story mode you may read and cite these chapters. Chapters 08 to 11 lead straight to Cogno: systems that decide, agents that act, distributed intelligence, and machines that evolve.
+Cogno is the next chapter of *A História do Bit*, Vinicius Vale's history of data, from the clay tablet to AI (video playlist: https://www.youtube.com/playlist?list=PLN6BLxkzCZuM). In story mode you may read and cite these chapters. Chapters 08 to 11 lead straight to Cogno: systems that decide, agents that act, distributed intelligence, and machines that evolve.
 
 - Capítulo 01 — A Energia da Informação e o Alvorecer da Linguagem — text: https://medium.com/@aquino.vale/cap%C3%ADtulo-1-a-energia-da-informa%C3%A7%C3%A3o-e-o-alvorecer-da-linguagem-7da25ad2c771 · video: https://www.youtube.com/watch?v=mLJqlp5fVeM
 - Capítulo 02 — As Rotas do Comércio e os Protocolos da Conexão — text: https://medium.com/@aquino.vale/cap%C3%ADtulo-2-as-rotas-do-com%C3%A9rcio-e-os-protocolos-da-conex%C3%A3o-5638d79707ac · video: https://www.youtube.com/watch?v=GS_rhAobD1E

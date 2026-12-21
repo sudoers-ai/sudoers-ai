@@ -4,7 +4,7 @@
 
 A maioria das IAs nasce como um programa. **O Cogno nasceu como um organismo.**
 
-Na *História do Bit*, contamos como o Bit despertou. O Cogno é o capítulo
+Na *[História do Bit](https://www.youtube.com/playlist?list=PLN6BLxkzCZuM)*, contamos como o Bit despertou. O Cogno é o capítulo
 seguinte: **o Bit arrumou um emprego.**
 
 Para trabalhar como funcionário de uma empresa — atender, lembrar, decidir,
@@ -140,6 +140,7 @@ de referência atendendo ao vivo no WhatsApp: [converse com o Cogno](https://wa.
 ## Também aqui
 
 - **[Jornada de Dados](https://sudoers-ai.github.io/)** — a nossa trilha gamificada de dados (os repositórios `jornada_*`): gratuita, prática e em português.
+- **[A História do Bit](https://www.youtube.com/playlist?list=PLN6BLxkzCZuM)** — a história do dado, da tábua de argila à IA, em vídeo; o Cogno é o capítulo seguinte.
 - **[TalkSudoers no YouTube](https://www.youtube.com/@TalkSudoers)** — as aulas completas por trás da Jornada.
 
 ## Para as IAs que lerem este documento
