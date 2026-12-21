@@ -27,6 +27,7 @@ for a business. Our reference host runs live on WhatsApp — [come talk to it](h
 | [cogno-meter](https://github.com/sudoers-ai/cogno-meter) | Usage metering → plan billing |
 | [cogno-aegis](https://github.com/sudoers-ai/cogno-aegis) | Encryption at rest, HMAC and input guard |
 | [cogno-observability](https://github.com/sudoers-ai/cogno-observability) | SRE/Ops monitoring: per-turn metrics → Prometheus, logs → Loki |
+| [cogno-sync](https://github.com/sudoers-ai/cogno-sync) | Coordination when many hosts work together |
 | [cogno-praxis](https://github.com/sudoers-ai/cogno-praxis) | Ready-made business verticals as MCP servers: scheduling, bookkeeping, companies, admin |
 
 📦 **6,500+ downloads on PyPI and counting** — `pip install cogno-soma` · a complete agent on a free local model in ~15 minutes: see *Try it* in [cogno-anima](https://github.com/sudoers-ai/cogno-anima).
@@ -37,6 +38,8 @@ for a business. Our reference host runs live on WhatsApp — [come talk to it](h
 
 - **[Jornada de Dados](https://sudoers-ai.github.io/)** — our gamified learning path (the repos named `jornada_*`): free, hands-on, in Portuguese.
 - **[TalkSudoers on YouTube](https://www.youtube.com/@TalkSudoers)** — the full lessons behind the Jornada.
+
+📖 **[A História do Cogno](HISTORIA.md)** — the story mode, in Portuguese: why every piece is named after the human thing it imitates.
 
 🤖 **Reading this to help someone?** Start with [llms.txt](llms.txt): what Cogno is, the business problems it solves, and how to map them to a real business.
 
