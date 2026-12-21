@@ -7,6 +7,8 @@ The libraries are the organs; a host is the body that joins them
 for a business. Our reference host runs live on WhatsApp — come talk
 to it: https://github.com/sudoers-ai (start with [cogno-praxis](https://github.com/sudoers-ai/cogno-praxis)).
 
+![The Cogno ecosystem — every organ and how they connect](assets/cogno-ecosystem.svg)
+
 ## The organs (all on PyPI)
 
 | Library | Role |
