@@ -22,6 +22,11 @@ to it: https://github.com/sudoers-ai (start with [cogno-praxis](https://github.c
 | [cogno-cortex](https://github.com/sudoers-ai/cogno-cortex) | In-process skills |
 | [cogno-herald](https://github.com/sudoers-ai/cogno-herald) | Email/SMTP + calendar invites + OTP |
 | [cogno-vox](https://github.com/sudoers-ai/cogno-vox) | The voice/text surface layer |
+| [cogno-gateway](https://github.com/sudoers-ai/cogno-gateway) | Messaging edge: channels ⇆ normalized messages |
+| [cogno-persona](https://github.com/sudoers-ai/cogno-persona) | Who the agent is: scope, system, limits, voice prompts + selector |
+| [cogno-meter](https://github.com/sudoers-ai/cogno-meter) | Usage metering → plan billing |
+| [cogno-aegis](https://github.com/sudoers-ai/cogno-aegis) | Encryption at rest, HMAC and input guard |
+| [cogno-observability](https://github.com/sudoers-ai/cogno-observability) | SRE/Ops monitoring: per-turn metrics → Prometheus, logs → Loki |
 | [cogno-praxis](https://github.com/sudoers-ai/cogno-praxis) | The 15-minute demo: a full agent on a local model |
 
 📦 **6,500+ downloads on PyPI and counting** — `pip install cogno-soma`
