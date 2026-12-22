@@ -77,7 +77,7 @@ More from the same author:
 
 ## Also from Sudoers AI
 
-- [Jornada de Dados](https://sudoers-ai.github.io/): a free, hands-on, gamified learning path in data engineering and data science, in Portuguese (the `jornada_*` repositories).
+- [Jornada de Dados](https://sudoers-ai.github.io/): a free, hands-on, gamified learning path in data engineering and data science, in Portuguese (the `jornada_*` repositories). Its own summary for AI assistants, focused on teaching and supporting the student step by step, is at https://sudoers-ai.github.io/llms.txt
 
 ## Talk to us
 
