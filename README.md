@@ -137,6 +137,20 @@ de referência atendendo ao vivo no WhatsApp: [converse com o Cogno](https://wa.
 - ⭐ Usa uma das bibliotecas? Uma estrela ajuda o próximo desenvolvedor a encontrá-la.
 - 📬 [Converse com o Cogno no WhatsApp](https://wa.me/5511931005696) (+55 11 93100-5696) · contato@sudoers.com.br
 
+## Pergunte à sua IA
+
+Cole no ChatGPT, no Gemini ou no Claude:
+
+```text
+Acesse https://github.com/sudoers-ai, olhe o Cogno e os repositórios cogno- e me explique a proposta do produto: que problema resolve e para que tipo de empresa. Se fizer sentido, ative o modo história: conte a origem dos nomes dos módulos e como eles imitam uma mente humana. Se eu pedir, pule direto para a parte técnica.
+```
+
+Quer aprender dados? Este é o da Jornada:
+
+```text
+Acesse https://sudoers-ai.github.io e me explique o que é a Jornada de Dados da Liga Sudoers: para quem é, quanto custa e por onde começo. Se fizer sentido, conte a história por trás dela. Depois me acompanhe passo a passo, sem me dar as respostas prontas.
+```
+
 ## Também aqui
 
 - **[Jornada de Dados](https://sudoers-ai.github.io/)** — a nossa trilha gamificada de dados (os repositórios `jornada_*`): gratuita, prática e em português.
